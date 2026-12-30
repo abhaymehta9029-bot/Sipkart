@@ -1,0 +1,4 @@
+com\sipkart\auth\service\AuthServiceTest.class
+com\sipkart\auth\service\OtpServiceTest.class
+com\sipkart\security\JwtServiceTest.class
+com\sipkart\compliance\ComplianceGuardTest.class

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SipKart — Smart Liquor Ordering & Delivery Management System
 
 SipKart is a centralized, multi-vendor liquor ordering and single-partner multi-shop delivery management platform built with **React + Vite + Tailwind CSS**, **Java 21 + Spring Boot 3.5**, and **PostgreSQL 18 (Flyway)**.
@@ -106,3 +107,7 @@ npm install
 npm run dev
 ```
 Open `http://localhost:5173`.
+=======
+# Sipkart
+Sipkart is a demo web application created solely for educational and portfolio purposes. All products, prices, brands, and images displayed on this site are for demonstration only. No real transactions, payments, or deliveries take place. Do not enter real credit/debit card details or sensitive personal information.
+>>>>>>> 6e191a367dfa325c761e41d915080a7ca10d0434
